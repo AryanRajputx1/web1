@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARYAN RAJPUT | Cybersecurity Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#ffdad6",
+                    "secondary": "#dbb8ff",
+                    "on-tertiary-fixed": "#002022",
+                    "secondary-fixed-dim": "#dbb8ff",
+                    "on-surface": "#dfe2ef",
+                    "on-error": "#690005",
+                    "surface-container-high": "#262a34",
+                    "surface": "#0f131c",
+                    "surface-container-low": "#181b25",
+                    "tertiary-container": "#00a0aa",
+                    "on-primary-fixed-variant": "#8f0040",
+                    "on-background": "#dfe2ef",
+                    "on-primary-fixed": "#3f0018",
+                    "on-primary": "#66002b",
+                    "tertiary-fixed-dim": "#00dbe9",
+                    "inverse-primary": "#bb0055",
+                    "inverse-on-surface": "#2c303a",
+                    "surface-dim": "#0f131c",
+                    "surface-variant": "#31353f",
+                    "error": "#ffb4ab",
+                    "inverse-surface": "#dfe2ef",
+                    "on-secondary": "#480083",
+                    "on-tertiary-container": "#002f33",
+                    "secondary-container": "#9100fe",
+                    "surface-tint": "#ffb1c2",
+                    "primary-fixed-dim": "#ffb1c2",
+                    "on-tertiary": "#00363a",
+                    "surface-container": "#1c1f29",
+                    "tertiary": "#00dbe9",
+                    "tertiary-fixed": "#7df4ff",
+                    "outline-variant": "#5c3f45",
+                    "on-surface-variant": "#e5bcc4",
+                    "surface-container-lowest": "#0a0e17",
+                    "background": "#0f131c",
+                    "on-secondary-fixed": "#2b0052",
+                    "primary-container": "#ff4c87",
+                    "primary-fixed": "#ffd9e0",
+                    "on-primary-container": "#590025",
+                    "outline": "#ac878e",
+                    "surface-bright": "#353943",
+                    "on-secondary-fixed-variant": "#6600b6",
+                    "surface-container-highest": "#31353f",
+                    "error-container": "#93000a",
+                    "secondary-fixed": "#efdbff",
+                    "on-tertiary-fixed-variant": "#004f54",
+                    "on-secondary-container": "#f0ddff",
+                    "primary": "#ffb1c2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #0f131c; color: #dfe2ef; font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-effect { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .neon-glow { text-shadow: 0 0 20px rgba(255, 0, 119, 0.4); }
+        .asymmetric-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2rem; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        
+        .tech-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            perspective: 1000px;
+        }
+        .tech-card:hover {
+            transform: translateY(-10px) rotateX(5deg) rotateY(5deg);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 0, 119, 0.2);
+        }
+        .tech-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), transparent);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-primary-container selection:text-white">
+<!-- TopAppBar Shared Component -->
+<header class="fixed top-0 w-full z-50 bg-[#0A0E17]/80 backdrop-blur-xl flex justify-between items-center px-8 h-20 w-full max-w-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#FF0077]" style="font-size: 28px;">security</span>
+<span class="text-2xl font-bold tracking-tighter text-[#FF0077] font-['Space_Grotesk']">ARYAN_RAJPUT</span>
+</div>
+<nav class="hidden md:flex gap-12 font-['Space_Grotesk'] tracking-widest text-[11px] uppercase items-center">
+<a class="text-[#FF0077] border-b-2 border-[#FF0077] pb-1" href="#">PROJECTS</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">ABOUT</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">SKILLS</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">CONTACT</a>
+</nav>
+<button class="bg-[#FF0077] text-white px-6 py-2 font-['Space_Grotesk'] font-bold text-xs tracking-widest hover:bg-opacity-90 active:scale-95 duration-200 rounded-xl">
+            HIRE ME
+        </button>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[921px] w-full flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img alt="Abstract visualization of digital security, servers, and network connections in a dark neon environment" class="w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-700 scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAmvJ3q_rnhJs4XgLNBaNPWYbGzxx-sRnJWJiMw9ijVDV4vnaJXuKhpH-03GP2R6LnxvNU3r4i1s0l8XHwf3lthxtFTQfLwljcSEBqImKZfJtr83gBvrYPH6VJIkGAXT2mIVrDm05nPJawEEYJ-2NoCeBBCj3AhjRfVwk2LdzB1WsBMPkmD3eCHBth5wCgPZaBCnME3WnHYrfMvhMbwSM1NMExTcSDs-T_1HJV9d6hMj3VY4iBn4ih56C03WhSsD6xB7bUTRQAhy4"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-transparent to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+</div>
+<div class="container mx-auto px-12 relative z-10">
+<div class="max-w-4xl ml-[5%]">
+<span class="text-tertiary font-headline uppercase tracking-[0.4em] text-xs mb-6 block font-medium">Cybersecurity Analyst | DevSecOps Enthusiast</span>
+<h1 class="text-[clamp(3rem,8vw,6rem)] font-headline font-black leading-[0.9] tracking-tighter mb-8 text-on-surface">
+                        SECURING <br/> <span class="text-[#FF0077] neon-glow">THE INFRA.</span>
+</h1>
+<div class="flex gap-4 items-center">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-container px-10 py-5 rounded-xl font-headline font-bold text-sm tracking-widest flex items-center gap-3 hover:shadow-[0_0_30px_rgba(255,76,135,0.4)] transition-all">
+                            VIEW PROJECTS
+                            <span class="material-symbols-outlined">terminal</span>
+</button>
+<button class="border border-outline-variant/20 hover:bg-surface-container-high px-10 py-5 rounded-xl font-headline font-bold text-sm tracking-widest transition-all">
+                            DOWNLOAD CV
+                        </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-12 flex items-center gap-4 text-outline font-headline text-[10px] tracking-[0.3em] uppercase">
+<span class="w-12 h-px bg-outline-variant"></span>
+                DECODING REALITY
+            </div>
+</section>
+<!-- Tech Stack Section (Updated) -->
+<section class="py-32 px-8 bg-surface-container-lowest overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="mb-20 text-center">
+<h6 class="text-primary font-headline text-xs tracking-[0.6em] uppercase mb-4">Core Competencies</h6>
+<h2 class="text-6xl font-headline font-black mb-4">THE TECH STACK</h2>
+<div class="w-24 h-1 bg-[#FF0077] mx-auto"></div>
+</div>
+<div class="grid lg:grid-cols-3 gap-10">
+<!-- Cybersecurity Category -->
+<div class="space-y-6">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-3xl">shield</span>
+<h3 class="text-xl font-headline font-bold tracking-widest uppercase">Cybersecurity</h3>
+</div>
+<div class="grid gap-4">
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-primary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">bug_report</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold mb-1">Burp Suite</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">Penetration Testing</p>
+</div>
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-primary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">list_alt</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold mb-1">OWASP Top 10</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">Web Vulnerabilities</p>
+</div>
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-primary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">security</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold mb-1">Network Security</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">Hardening &amp; Defense</p>
+</div>
+</div>
+</div>
+<!-- Infrastructure & Cloud Category -->
+<div class="space-y-6">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-tertiary text-3xl">cloud</span>
+<h3 class="text-xl font-headline font-bold tracking-widest uppercase">Infrastructure</h3>
+</div>
+<div class="grid gap-4">
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-tertiary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">token</span>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-on-surface font-headline font-bold mb-1">Docker &amp; K8S</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">Containerization</p>
+</div>
+</div>
+</div>
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-tertiary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">terminal</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold mb-1">Linux Admin</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">System Architecture</p>
+</div>
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-tertiary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">hub</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold mb-1">Active Directory</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">Identity Management</p>
+</div>
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-tertiary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">verified_user</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold mb-1">Secure Deployment</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">CI/CD Pipelines</p>
+</div>
+</div>
+</div>
+<!-- Networking Category -->
+<div class="space-y-6">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-secondary text-3xl">lan</span>
+<h3 class="text-xl font-headline font-bold tracking-widest uppercase">Networking</h3>
+</div>
+<div class="grid gap-4">
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-secondary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">settings_ethernet</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold mb-1">TCP/IP Stack</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">Protocol Analysis</p>
+</div>
+<div class="tech-card bg-surface-container-low p-6 rounded-2xl border border-white/5 relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 text-secondary opacity-10 text-8xl transition-all group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-size: 80px;">router</span>
+</div>
+<h4 class="text-on-surface font-headline font-bold mb-1">CCNA Fundamentals</h4>
+<p class="text-outline text-[10px] uppercase tracking-widest">Routing &amp; Switching</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Projects -->
+<section class="py-32 px-8 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="mb-20 flex justify-between items-end">
+<div>
+<h2 class="text-5xl font-headline font-bold mb-4">DEPLOYED LABS</h2>
+<p class="text-on-surface-variant max-w-md font-body leading-relaxed">Practical implementations of security testing, container orchestration, and DevSecOps pipelines.</p>
+</div>
+<div class="text-right">
+<span class="text-tertiary font-headline text-5xl font-black">004</span>
+<div class="text-[10px] tracking-widest text-outline uppercase mt-1">Active Projects</div>
+</div>
+</div>
+<div class="grid grid-cols-12 grid-rows-2 gap-8 h-[1000px]">
+<!-- Project 1 -->
+<div class="col-span-8 row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-low cursor-pointer">
+<img alt="Cybersecurity lab environment with code terminals and network diagrams" class="w-full h-full object-cover opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK6dqolzx8IyFiQ4VNaUR0Ymwtb77NeHMuQgIUzx9LdchjvQqCHUK_E9oeqU7WP6pSsfQMGooTPI4vcvhoBInnF4uRKjFGVRXQcGo_jLhoyYC2SEMGu_xfRuaLpFWhHVIkFEaoZ38sz-CHBGCz_QLzfjuxXSvvcG2_9bOtGG83pN9OYM04NJWY6ijoyPOKnj8fzOmcGAOmN_5iF25LIbtcKrQ75bHCUHFPeqd6aQY4nPUAOrdEa6eJbvCFPE9WzRdgM74ip-mga54"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-12 flex flex-col justify-end">
+<span class="text-tertiary font-headline text-xs tracking-widest mb-4">DEVSECOPS_01 / CORE PIPELINE</span>
+<h3 class="text-4xl font-headline font-black mb-6">DEVSECOPS FUNDAMENTALS</h3>
+<div class="flex gap-4">
+<span class="bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[10px] font-bold tracking-widest border border-white/5 uppercase">DOCKER</span>
+<span class="bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[10px] font-bold tracking-widest border border-white/5 uppercase">KUBERNETES</span>
+<span class="bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[10px] font-bold tracking-widest border border-white/5 uppercase">LINUX</span>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="col-span-4 row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-low cursor-pointer">
+<img alt="Web application security testing interface with vulnerability scanners" class="w-full h-full object-cover opacity-50 group-hover:scale-110 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHS35Qwg1pPPV3s0PRufqlTart8_SzqpEFcDR1uivf73tCl-5TH-T4GTnAYaNhnqDc0YQi7Q0D3MTyvotGDVje0ZifheE1vDYDBgYij4CMj5IdW-luQYEoGQAebqOlV7MQ6KIgUk6rFCxG_T3Xu3vg8N4Jb0y3k7UewOBXM0YBpD656atVCfAVEeNoKUZU8_QAfdzaRpTxKbBj5ZT-WSuxK11I6dIt3-uGChhPN-aILNQQeM8VarZ0mF89FrhaKC2ALUMdTN3_yjM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-8 flex flex-col justify-end">
+<h4 class="text-xl font-headline font-bold">WEB APP SECURITY TESTING</h4>
+<span class="text-outline text-[10px] tracking-widest mt-2 uppercase">BURP SUITE // HTTP // OWASP</span>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="col-span-4 row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-low cursor-pointer">
+<img alt="Docker container icons in a dark digital void" class="w-full h-full object-cover opacity-50 group-hover:scale-110 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCC27ASTEiOb5p8TjFGpJcnw2K87lXCgc_yeoJ8ysPiakr-7ssfiUasv6f9Z4ss4FgModr58309Hk-E1PugqBlyIZeK-KfrgOd2NT7ISj6Edmr33QwrlmbwRuYQAzshZf4UEeRTfuOxTNgQ-eGpLEKoJJerCxG2umuzOpY3WX4oKzS7FuY5HaWUNKvav-ZoY0t3SePGGa14TEvQ1Phm9kR-gH5vC485LNwyfL07wcpyeGvcnKc4gwGeDODCzpFf2kA_eaPfzQk6uwg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-8 flex flex-col justify-end">
+<h4 class="text-xl font-headline font-bold">GUESTBOOK APP (DOCKER)</h4>
+<span class="text-outline text-[10px] tracking-widest mt-2 uppercase">VOLUMES // LINUX ADMINISTRATION</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-32 bg-surface-container-low border-y border-white/5">
+<div class="container mx-auto px-8 lg:px-24">
+<div class="flex flex-col lg:flex-row gap-20 items-center">
+<div class="w-full lg:w-1/2 relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 border-t border-l border-primary/30"></div>
+<img alt="Retro-futuristic animated style digital art of a high-tech obsidian server tower with glowing neon circuits" class="w-full aspect-square object-cover rounded-lg filter grayscale contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCE-sqenwvyPWD1TJVGNepZxy7dgK4ORZxI9JmuaV4ohjDtGR2JLrC2biCrCnzFAhfDEiB7h09evPti76zkIVtRrMv_-RrDWoozdxh8fHZtnz_GQX9oUeTV7Eph7-cmxVlSCSXB9ShPMkMnNq8qEz6lOb6BBJ7TNH0rAZkQlg5yRCLH9uGUwDjpa2VUBoykCTJnE_z9bvoL_jmAtJSqrhfj4W91sYhmM4LWc-WmZK_4DPaDYB0vr1BVcFy4I5L5Nndb4TxCp2gff7I"/>
+<div class="absolute -bottom-6 -right-6 bg-primary p-8 rounded-xl shadow-2xl">
+<span class="material-symbols-outlined text-on-primary-container text-4xl" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+</div>
+</div>
+<div class="w-full lg:w-1/2">
+<h6 class="text-tertiary font-headline text-xs tracking-[0.5em] uppercase mb-6">THE ANALYST</h6>
+<h2 class="text-5xl font-headline font-black mb-8 leading-tight">ARYAN RAJPUT. <br/>BRIDGING IT SUPPORT &amp; SECURITY.</h2>
+<p class="text-on-surface-variant font-body text-lg leading-relaxed mb-8">
+                            I have a background in IT Support and customer service, with hands-on experience in troubleshooting systems, supporting users, and managing technical issues. I am Security+ certified and currently focused on building practical skills in Cybersecurity and DevSecOps.
+                        </p>
+<div class="grid grid-cols-2 gap-8 py-8 border-t border-outline-variant/20">
+<div>
+<h5 class="text-primary font-headline text-sm font-bold mb-2">EXPERIENCE</h5>
+<p class="text-outline text-xs leading-loose tracking-wide font-body">IT Support / Customer Service Experience at Leon's.</p>
+</div>
+<div>
+<h5 class="text-primary font-headline text-sm font-bold mb-2">LOCATION</h5>
+<p class="text-outline text-xs leading-loose tracking-wide font-body">Based in Canada // Remote Ready.</p>
+</div>
+</div>
+<div class="mt-8">
+<h5 class="text-primary font-headline text-sm font-bold mb-4">KEY SKILLS OVERVIEW</h5>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-high px-4 py-2 rounded-lg text-xs font-bold text-outline">Cybersecurity</span>
+<span class="bg-surface-container-high px-4 py-2 rounded-lg text-xs font-bold text-outline">Networking</span>
+<span class="bg-surface-container-high px-4 py-2 rounded-lg text-xs font-bold text-outline">DevSecOps</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 px-8 bg-surface">
+<div class="max-w-5xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16">
+<div>
+<h2 class="text-6xl font-headline font-black mb-8">SECURE <br/> CHANNEL.</h2>
+<p class="text-on-surface-variant text-lg mb-12">Interested in collaboration or have a technical role available? Connect with me through the encrypted portal.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-6 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center border border-white/5 group-hover:border-primary/50 transition-all">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<div>
+<div class="text-[10px] text-outline tracking-widest uppercase">Direct Email</div>
+<div class="text-on-surface font-headline font-bold">RAJPUTARYAN2780@GMAIL.COM</div>
+</div>
+</div>
+<a class="flex items-center gap-6 group cursor-pointer" href="https://www.linkedin.com/in/aryan-rajput-30496023b/" target="_blank">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center border border-white/5 group-hover:border-primary/50 transition-all">
+<span class="material-symbols-outlined text-primary">link</span>
+</div>
+<div>
+<div class="text-[10px] text-outline tracking-widest uppercase">LinkedIn Profile</div>
+<div class="text-on-surface font-headline font-bold uppercase">ARYAN-RAJPUT-30496023B</div>
+</div>
+</a>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-2xl border border-white/5">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="text-[10px] font-headline tracking-widest text-outline uppercase px-2">Sender ID</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 text-on-surface focus:ring-1 focus:ring-primary/50 transition-all placeholder:text-outline/50" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] font-headline tracking-widest text-outline uppercase px-2">Email Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 text-on-surface focus:ring-1 focus:ring-primary/50 transition-all placeholder:text-outline/50" placeholder="email@provider.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] font-headline tracking-widest text-outline uppercase px-2">Message Payload</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 text-on-surface focus:ring-1 focus:ring-primary/50 transition-all placeholder:text-outline/50 resize-none" placeholder="Transmission details..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary-container font-headline font-bold py-4 rounded-xl tracking-[0.2em] hover:bg-primary-container transition-all shadow-lg active:scale-[0.98]">
+                                TRANSMIT PACKET
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-[#0A0E17] border-t border-white/5 w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-8 w-full">
+<div class="flex flex-col items-center md:items-start">
+<span class="text-lg font-black text-white font-['Space_Grotesk'] mb-2">ARYAN RAJPUT</span>
+<p class="text-slate-500 font-['Space_Grotesk'] uppercase text-[10px] tracking-widest">© 2024 ARYAN RAJPUT. SECURING THE VOID.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 font-['Space_Grotesk'] uppercase text-[10px] tracking-widest">
+<a class="text-slate-500 hover:text-[#00dbe9] transition-colors" href="#">PROJECTS</a>
+<a class="text-slate-500 hover:text-[#00dbe9] transition-colors" href="#">ABOUT</a>
+<a class="text-slate-500 hover:text-[#00dbe9] transition-colors" href="#">LINKEDIN</a>
+<a class="text-slate-500 hover:text-[#00dbe9] transition-colors" href="#">GITHUB</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 flex items-center justify-center border border-white/10 rounded-full text-slate-500 hover:text-white hover:border-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm">shield</span>
+</div>
+<div class="w-10 h-10 flex items-center justify-center border border-white/10 rounded-full text-slate-500 hover:text-white hover:border-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm">terminal</span>
+</div>
+</div>
+</footer>
+</body></html>
